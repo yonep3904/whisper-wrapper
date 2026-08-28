@@ -8,3 +8,8 @@ dependencies = [
     "openai-whisper>=20250625",
     "typer>=0.27.2",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.5",
+]
