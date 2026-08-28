@@ -1,7 +1,7 @@
 [project]
 name = "whisper-wrapper"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "A simple CLI wrapper for OpenAI Whisper"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
