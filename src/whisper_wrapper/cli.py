@@ -170,6 +170,7 @@ def main(
             f"→ [cyan]{job.output_path}[/cyan]"
         )
 
+
 def cli() -> None:
     app = typer.Typer(
         context_settings={
@@ -179,6 +180,7 @@ def cli() -> None:
 
     app.command()(main)
     app()
+
 
 if __name__ == "__main__":
     cli()
